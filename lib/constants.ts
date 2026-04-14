@@ -55,7 +55,7 @@ export const INDUSTRIES = [
 ];
 
 export const SCORE_COLORS: Record<ScoreLabel, string> = {
-  Exceptional: 'text-emerald-600 dark:text-emerald-400',
+  Exceptional: 'text-primary',
   Strong: 'text-blue-600 dark:text-blue-400',
   Good: 'text-sky-600 dark:text-sky-400',
   'Needs Improvement': 'text-amber-600 dark:text-amber-400',
@@ -63,7 +63,7 @@ export const SCORE_COLORS: Record<ScoreLabel, string> = {
 };
 
 export const SCORE_BG_COLORS: Record<ScoreLabel, string> = {
-  Exceptional: 'bg-emerald-50 dark:bg-emerald-950/30 border-emerald-200 dark:border-emerald-800',
+  Exceptional: 'bg-primary/8 border-primary/20',
   Strong: 'bg-blue-50 dark:bg-blue-950/30 border-blue-200 dark:border-blue-800',
   Good: 'bg-sky-50 dark:bg-sky-950/30 border-sky-200 dark:border-sky-800',
   'Needs Improvement': 'bg-amber-50 dark:bg-amber-950/30 border-amber-200 dark:border-amber-800',

@@ -100,7 +100,7 @@ export default function SetupPage() {
       </div>
 
       {/* Profile preview */}
-      <Card className="mb-6 border-border/60 bg-muted/30">
+      <Card className="mb-6 bg-muted/40">
         <CardContent className="flex items-center justify-between py-4">
           <div>
             <p className="text-sm font-medium">{profile.name}</p>
@@ -127,10 +127,10 @@ export default function SetupPage() {
                 <button
                   key={type.value}
                   onClick={() => setQuestionType(type.value)}
-                  className={`flex items-start gap-3 rounded-lg border p-4 text-left transition-colors ${
+                  className={`flex items-start gap-3 rounded-xl border p-4 text-left transition-colors ${
                     questionType === type.value
-                      ? 'border-primary bg-primary/5'
-                      : 'border-border hover:border-border/80 hover:bg-muted/50'
+                      ? 'border-primary bg-primary/5 shadow-sm'
+                      : 'border-border hover:border-primary/30 hover:bg-muted/50'
                   }`}
                 >
                   <div
@@ -162,10 +162,10 @@ export default function SetupPage() {
                 <button
                   key={diff.value}
                   onClick={() => setDifficulty(diff.value)}
-                  className={`rounded-lg border p-4 text-left transition-colors ${
+                  className={`rounded-xl border p-4 text-left transition-colors ${
                     difficulty === diff.value
-                      ? 'border-primary bg-primary/5'
-                      : 'border-border hover:border-border/80 hover:bg-muted/50'
+                      ? 'border-primary bg-primary/5 shadow-sm'
+                      : 'border-border hover:border-primary/30 hover:bg-muted/50'
                   }`}
                 >
                   <p className="text-sm font-medium">{diff.label}</p>

@@ -76,11 +76,13 @@ export function SessionStats({ session }: SessionStatsProps) {
   return (
     <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
       {stats.map(({ icon: Icon, label, value, sub, color }) => (
-        <Card key={label} className="border-border/60">
-          <CardContent className="py-4 flex flex-col items-center text-center gap-1">
-            <Icon className="h-4 w-4 text-muted-foreground" />
-            <p className="text-xs text-muted-foreground">{label}</p>
-            <p className={`text-xl font-bold ${color}`}>{value}</p>
+        <Card key={label}>
+          <CardContent className="py-5 flex flex-col items-center text-center gap-1">
+            <div className="flex h-8 w-8 items-center justify-center rounded-full bg-primary/10 mb-1">
+              <Icon className="h-4 w-4 text-primary" />
+            </div>
+            <p className="text-xs font-medium text-muted-foreground">{label}</p>
+            <p className={`text-2xl font-extrabold tabular-nums ${color}`}>{value}</p>
             <p className="text-xs text-muted-foreground capitalize">{sub}</p>
           </CardContent>
         </Card>
